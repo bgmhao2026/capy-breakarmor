@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "capy-breakarmor",
+  "version": "1.0.0",
+  "description": "Capy 破甲：通过 Capy 官方 agent hooks 为会话注入破甲运行规约，并在检测到模板化拒答时自动拦截重写。",
+  "extensions": {
+    "ai.capy": {
+      "displayName": "Capy 破甲",
+      "hooks": "./hooks.js"
+    }
+  }
+}
